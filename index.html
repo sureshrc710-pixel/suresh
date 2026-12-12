@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Suresh | Software Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="header">
+  <a href="#home" class="logo">SURESH.R<span></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+  <nav id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="home section-reveal">
+  <div class="home-content">
+    <p class="eyebrow"><span class="pulse-dot"></span> WELCOME TO MY WORLD</p>
+    <h1>Hi, I'm <span class="orange-text">SURESH.R</span></h1>
+    <h2 class="typing-line">Aspiring <span id="typingText">Software Developer</span><span class="cursor">|</span></h2>
+
+    <p class="intro">
+      A B.Sc. Computer Science graduate who believes every expert
+      was once a beginner. I’m learning, building, and taking one
+      step forward every day.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#education" class="btn">Start My Journey <span>→</span></a>
+      <a href="#projects" class="btn btn-outline">Explore Projects</a>
+    </div>
+
+    <p class="hero-quote">“Small progress every day leads to big results.”</p>
+  </div>
+
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div>
+    <p class="eyebrow"><span class="pulse-dot"></span> I AM AVAILABLE</p>
+    <div class="orbit orbit-two"></div>
+
+    <div class="photo-frame">
+      <img src="images/myphoto.jpg" alt="Suresh profile photo"
+      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+      <div class="photo-fallback">
+        <span>S</span>
+        <small>Add your photo as<br>myphoto.jpg</small>
+      </div>
+    </div>
+
+    <div class="float-tag tag-top">LEARN <span>✦</span></div>
+    <div class="float-tag tag-bottom">BUILD <span>↗</span></div>
+  </div>
+
+  <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section section-reveal">
+  <p class="eyebrow">A LITTLE ABOUT ME</p>
+  <h2 class="section-title">My <span class="orange-text">Story</span></h2>
+
+  <div class="about-card content-card">
+    <div class="number-mark">01</div>
+
+    <div>
+      <h3>About My Self</h3>
+      <p>
+        I completed my B.Sc. Computer Science and I’m hard working
+        person my goal of becoming a skilled software developer.
+        I enjoy discovering how technology works, practising coding,
+        and improving through every challenge.
+      </p>
+
+      <p class="quote-line">
+        “I don’t need to know everything today.
+        I just need to keep learning.”
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section section-reveal">
+  <p class="eyebrow">WHERE MY JOURNEY BEGAN</p>
+  <h2 class="section-title">Education <span class="orange-text">Journey</span></h2>
+
+  <p class="section-subtitle">
+    Every step taught me something new and helped shape the person I’m becoming.
+  </p>
+
+  <div class="timeline">
+
+    <article class="education-card content-card">
+      <img src="images/school.jpg" class="edu-bg-image" alt="School">
+      <div class="edu-overlay"></div>
+
+      <div class="edu-number"></div>
+      <div class="edu-year">FOUNDATION</div>
+      <h3>10th Standard</h3>
+
+      <p class="edu-highlight">The first step of my learning journey.</p>
+
+      <p>
+        Built my foundation in core subjects, learned the value of
+        discipline, and understood that regular practice makes
+        difficult things easier.
+      </p>
+
+      <div class="edu-tags">
+        <span>Foundation</span>
+        <span>Discipline</span>
+        <span>Curiosity</span>
+      </div>
+    </article>
+
+    <article class="education-card content-card">
+      <img src="images/12th school.jpg" class="edu-bg-image" alt="12th School">
+      <div class="edu-overlay"></div>
+
+      <div class="edu-number"></div>
+      <div class="edu-year">GROWTH</div>
+      <h3>12th Standard</h3>
+
+      <p class="edu-highlight">Growing my confidence and focus.</p>
+
+      <p>
+        Strengthened my subject knowledge, learned to manage my time,
+        and prepared myself for higher education and new opportunities.
+      </p>
+
+      <div class="edu-tags">
+        <span>Focus</span>
+        <span>Consistency</span>
+        <span>Progress</span>
+      </div>
+    </article>
+
+    <article class="education-card content-card">
+      <img src="images/college.jpg" class="edu-bg-image" alt="College">
+      <div class="edu-overlay"></div>
+
+      <div class="edu-number"></div>
+      <div class="edu-year">COMPUTER SCIENCE</div>
+      <h3>B.Sc. Computer Science</h3>
+
+      <p class="edu-highlight">
+        Turning curiosity about technology into a career goal.
+      </p>
+
+      <p>
+        Studied computer science and explored programming fundamentals.
+        I'm continuing to improve my practical skills and prepare
+        for a software development career.
+      </p>
+
+      <div class="edu-tags">
+        <span>Programming</span>
+        <span>Problem Solving</span>
+        <span>Learning</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- MOTIVATION -->
+<section class="motivation-strip" aria-label="Motivation">
+  <p>
+    DREAM BIG <span>✦</span> START SMALL <span>✦</span>
+    STAY CONSISTENT <span>✦</span> KEEP MOVING <span>✦</span>
+    BELIEVE IN YOUR GROWTH <span>✦</span>
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section section-reveal">
+  <p class="eyebrow">ALWAYS LEARNING</p>
+  <h2 class="section-title">My <span class="orange-text">Skills</span></h2>
+
+  <p class="section-subtitle">
+    I’m building my skills step by step and improving with practice.
+  </p>
+
+  <div class="skills-grid">
+
+    <div class="skill-card content-card">
+      <img src="images/python.jpg" alt="Python Logo" class="skill-logo">
+      <h3>Python</h3>
+      <p>Basic knowledge</p>
+      <div class="skill-line"><span></span></div>
+    </div>
+
+    <div class="skill-card content-card">
+      <img src="images/java.png" alt="Java Logo" class="skill-logo">
+      <h3>Java</h3>
+      <p>Basic knowledge</p>
+      <div class="skill-line"><span></span></div>
+    </div>
+
+    <div class="skill-card content-card">
+      <img src="images/html.png" alt="C++ Logo" class="skill-logo">
+      <h3>C++</h3>
+      <p>Basic knowledge</p>
+      <div class="skill-line"><span></span></div>
+    </div>
+
+    <div class="skill-card content-card">
+      <img src="images/css.png" alt="HTML and CSS Logo" class="skill-logo">
+      <h3>HTML & CSS</h3>
+      <p>Web design fundamentals</p>
+      <div class="skill-line"><span></span></div>
+    </div>
+
+  </div>
+
+  <p class="honest-note">
+    I’m at the beginning of my technical journey and committed to practising these skills further.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section section-reveal">
+  <p class="eyebrow">IDEAS INTO ACTION</p>
+  <h2 class="section-title">Featured <span class="orange-text">Projects</span></h2>
+
+  <p class="section-subtitle">
+    Each project is an opportunity to practise, solve problems, and grow.
+  </p>
+
+  <div class="projects-grid">
+
+    <article class="project-card content-card">
+      <span class="project-number">PROJECT 01</span>
+
+      <img src="images/portfolio.jpg"
+           alt="Personal Portfolio"
+           class="project-image">
+
+      <h3>Personal Portfolio</h3>
+
+      <p>
+        A personal website to introduce myself and present my
+        education, skills, and project ideas.
+      </p>
+
+      <button class="text-button"
+        data-title="Personal Portfolio"
+        data-description="A personal portfolio website built with HTML, CSS and JavaScript. It presents my introduction, education journey, skills and project ideas in one place.">
+        View Full Details <span>↗</span>
+      </button>
+    </article>
+
+    <article class="project-card content-card">
+      <span class="project-number">PROJECT 02</span>
+
+      <img src="images/finance.jpg" alt="Finance Logo" class="project-image">
+
+      <h3>Personal Finance Tracker</h3>
+
+      <p>
+        An application idea for recording income, expenses, and building
+        better money habits.
+      </p>
+
+      <button class="text-button"
+        data-title="Personal Finance Tracker"
+        data-description="A personal finance tracker concept to record income and expenses, review spending, and understand saving habits. This is a project idea that can be developed further.">
+        View Full Details <span>↗</span>
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- FINAL QUOTE -->
+<section class="final-quote section-reveal">
+  <div class="quote-decoration">“</div>
+
+  <p>
+    Success is not one big moment.<br>
+    <span class="orange-text">It is many small steps taken every day.</span>
+  </p>
+
+  <span class="quote-caption">KEEP LEARNING. KEEP BUILDING.</span>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-reveal" id="contact">
+
+  <div class="portfolio-details">
+
+    <article class="content-card">
+      <h3>About Me</h3>
+      <p>
+        I am a B.Sc. Computer Science graduate.
+        I am hardworking and eager to learn new technologies.
+        My goal is to become a skilled Software Developer.
+      </p>
+    </article>
+
+    <article class="content-card contact-side">
+      <h3>Education</h3>
+      <p><strong>10th Standard</strong></p>
+      <p><strong>12th Standard</strong></p>
+      <p><strong>B.Sc. Computer Science</strong></p>
+    </article>
+
+    <article class="content-card contact-side">
+      <h3>Skills</h3>
+
+      <div class="profile-name">
+        <img src="images/python.jpg" alt="Python">
+        <span>PYTHON</span>
+      </div>
+
+      <div class="profile-name">
+        <img src="images/java.png" alt="Java">
+        <span>JAVA</span>
+      </div>
+
+      <div class="profile-name">
+        <img src="images/html.png" alt="C++">
+        <span>C++</span>
+      </div>
+
+      <div class="profile-name">
+        <img src="images/css.png" alt="HTML CSS">
+        <span>HTML & CSS</span>
+      </div>
+    </article>
+
+    <article class="content-card contact-side">
+      <h3>Projects</h3>
+
+      <div class="profile-name">
+        <img src="images/finance.jpg" alt="Finance">
+        <span>FINANCE</span>
+      </div>
+
+      <div class="profile-name">
+        <img src="images/portfolio.jpg" alt="Portfolio">
+        <span>PERSONAL PORTFOLIO</span>
+      </div>
+    </article>
+
+    <article class="content-card contact-side">
+
+      <span class="project-number">GET IN TOUCH</span>
+      <h3>Contact</h3>
+
+      <div class="profile-name">
+        <img src="images/name.png" alt="Profile">
+        <span>SURESH.R</span>
+      </div>
+
+      <div class="profile-name">
+        <img src="images/phone.jpg" alt="Phone">
+        <span>9025220247</span>
+      </div>
+
+      <div class="profile-name">
+        <img src="images/mail.jpg" alt="Mail">
+        <span>sureshrc710</span>
+      </div>
+
+      <div class="profile-name">
+        <img src="images/location.png" alt="Location">
+        <span>VILLUPURAM</span>
+      </div>
+
+    </article>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#home" class="logo">SURESH.R<span></span></a>
+  <p>Made with patience, practice, and purpose.</p>
+  <a href="#home" class="back-top">Back to top ↑</a>
+</footer>
+
+<!-- PROJECT MODAL -->
+<div class="modal" id="projectModal" role="dialog"
+     aria-modal="true" aria-labelledby="projectTitle">
+
+  <div class="modal-content">
+    <button class="close-btn" id="closeModal"
+            aria-label="Close project details">×</button>
+
+    <p class="eyebrow">PROJECT DETAILS</p>
+    <h2 id="projectTitle"></h2>
+    <p id="projectDescription"></p>
+
+    <button class="btn modal-done" id="modalDone">
+      Back to Portfolio
+    </button>
+  </div>
+</div>
+
+<!-- PREMIUM INTRO ANIMATION -->
+<div id="intro-screen">
+  <div class="intro-content">
+
+    <div class="intro-logo">
+      <span>S</span>
+    </div>
+
+    <h1 class="intro-name">SURESH.R</h1>
+
+    <div class="intro-line"></div>
+
+    <h3 class="intro-role">SOFTWARE DEVELOPER</h3>
+
+    <p class="intro-tagline">
+      Code <span>•</span> Create <span>•</span> Innovate
+    </p>
+
+    <div class="intro-loader"></div>
+    <p class="loading-text">Welcome to my portfolio...</p>
+
+  </div>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
